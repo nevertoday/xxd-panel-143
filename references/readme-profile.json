@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 143｜Calligram Visual Poetry: rebuilds the key subject of a photo entirely out of words drawn from its subject, place, mood, action or memory, using larger letters for the skeleton and main outline, dense small text for shadows, texture and weight, and sparse words for edges and air, bending, clustering, breaking and thinning along the form like a calligram, in 2–4 brightened colours from the photo on a near-white ground with large deliberate whitespace, so from afar you see a clear image and up close you find it is all text. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-143 or asks for calligram, typographic illustration, word-art portraits or visual poetry from a photo.",
-  "short_description": "文字造型视觉诗：用从照片里提炼的文字堆出主体轮廓和明暗，远看是图，近看全是字",
+  "short_description": "彩词叠轮廓·文字图形化·玻璃框画：用从照片里提炼的文字堆出主体轮廓和明暗，远看是图，近看全是字",
   "zh-CN": {
-    "name": "文字造型视觉诗",
+    "name": "彩词叠轮廓·文字图形化·玻璃框画",
+    "old_name": "文字造型视觉诗",
+    "open": "杯子、花束和后视镜全换成了大小不一的英文词。暗处挤满了细字，边缘散开的字母还飘在白底上。",
+    "points": [
+      {
+        "title": "字跟画面唱反调",
+        "text": "日落后视镜那张，镜框里挤着「KEEP GOING」。镜子明明是往后照的，上面的字却催着往前开，一个往后看，一个往前赶，正好拌上了嘴。",
+        "sample": "sample-05.png"
+      },
+      {
+        "title": "拿咖啡液给杯子上色",
+        "text": "拿铁拉花那张，原本漆黑的杯子和杯碟都换成了深浅不同的棕色，这股棕就是从杯里的咖啡借来的。深棕的字扛起杯身，浅棕的字再绕出杯碟，整套器物就这么连成了一体。",
+        "sample": "sample-09.png"
+      }
+    ],
+    "trick": "用字拼东西，得先挑词，挑那个东西自己会说的话：咖啡杯用「COFFEE」，后视镜用「KEEP GOING」。远看是样子，近看念得出意思，一张画能看两遍。画猫就写它的名字，一遍遍写满脊背。",
+    "trick_prompt": "用主题文字直接构成主体：大字沿轮廓弯出骨架，密集小字填出暗部，边缘渐疏散开；提取2到4种原图色彩，留出大面积浅底。",
+    "when": "照片好配关键词的时候用：一杯咖啡、一束玫瑰、蒲公英，或者后视镜。",
     "tagline": "用从照片里提炼的文字拼出主体的轮廓和明暗，远看是图，近看全是字。",
     "look": "主体完全由文字构成：较大的字搭出骨架和主要轮廓，密集的小字堆出暗部、纹理和重量，稀疏的字形成边缘和消散的空气感；文字会沿主体走势弯曲、聚集、断开或逐渐变疏，像一首图形诗。文字内容从照片的主体、地点、情绪、动作或回忆里提炼，语种随画面语境，不用乱码和机械重复。颜色从照片取 2–4 种，提亮去灰，铺在近白的底上，周围留出大量空白。",
     "traits": [
