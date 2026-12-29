@@ -1,4 +1,4 @@
 interface:
   display_name: "XXD Panel 143"
   short_description: "彩词叠轮廓·文字图形化·玻璃框画：用从照片里提炼的文字堆出主体轮廓和明暗，远看是图，近看全是字"
-  default_prompt: "Use $xxd-panel-143 to turn my photo into Calligram Visual Poetry artwork."
+  default_prompt: "Use $xxd-panel-143 to turn my photo into Coloured Word Contours artwork."

@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 143｜Calligram Visual Poetry
+# XXD Panel 143｜Coloured Word Contours · Calligram · Glass-Framed Print
 
 **Builds your photo's subject out of words taken from the photo: an image from afar, all text up close.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+The cup, bouquet, and side mirror are all rebuilt out of words in different sizes. Tiny text packs tight into the shadows, and loose letters drift off the edges onto the white ground.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-05.png" alt="Words that talk back"><br><strong>Words that talk back</strong><br>In the sunset side mirror shot, “KEEP GOING” is squeezed right into the mirror's frame. A mirror is meant to look back, yet the words push you to drive forward. One looks behind while the other hurries you ahead, and the two end up bickering.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-09.png" alt="Coloured with the coffee"><br><strong>Coloured with the coffee</strong><br>In the latte art shot, the pitch-black cup and saucer shift into light and dark shades of brown, borrowed straight from the coffee inside. Dark brown words anchor the body of the cup, and lighter brown words curve around the saucer. That shared palette ties the whole set together as one.</td>
+  </tr>
+</table>
+
+**Steal this trick:** Before building a shape out of words, pick what the subject itself would say, like “COFFEE” for a cup or “KEEP GOING” for a side mirror. From a distance you see the silhouette, and up close you read the message, so you get to look at the same picture twice. If you are drawing a cat, fill its back with its name, over and over.
+
+Copy this line:
+
+> Build the subject directly out of themed words: curve larger letters along the contours to form the skeleton, pack dense small text into the shadows, and let the text gradually thin out and scatter along the edges. Extract 2 to 4 colours from the original photo and leave an expansive pale background.
+
+**When to use it:** Best for photos that pair easily with a word or short phrase, like a cup of coffee, a bouquet of roses, a dandelion, or a side mirror.
+
+**Formerly:** Calligram Visual Poetry<br>**Keywords:** Calligram poetry · Outline made of words from the photo · Letter spacing and text density · Text as image · Generous whitespace
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 143 prompt.
 
-- **What it looks like:** The subject is made entirely of text: larger letters form the skeleton and main outline, dense small text builds shadows, texture and weight, and sparse words make the edges and the air around it; the words bend, cluster, break off or thin out along the shape, like a visual poem. The words come from the photo's subject, place, mood, action or memories, in whatever language suits the scene, with no gibberish or mechanical repetition. Two to four brightened colours from the photo sit on a near-white ground with plenty of empty space around.
-- **Keywords:** Calligram poetry · Outline made of words from the photo · Letter spacing and text density · Text as image · Generous whitespace
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 

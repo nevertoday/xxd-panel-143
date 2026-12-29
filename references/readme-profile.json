@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 143｜Calligram Visual Poetry: rebuilds the key subject of a photo entirely out of words drawn from its subject, place, mood, action or memory, using larger letters for the skeleton and main outline, dense small text for shadows, texture and weight, and sparse words for edges and air, bending, clustering, breaking and thinning along the form like a calligram, in 2–4 brightened colours from the photo on a near-white ground with large deliberate whitespace, so from afar you see a clear image and up close you find it is all text. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-143 or asks for calligram, typographic illustration, word-art portraits or visual poetry from a photo.",
+  "skill_description": "XXD Panel 143｜Coloured Word Contours · Calligram · Glass-Framed Print: rebuilds the key subject of a photo entirely out of words drawn from its subject, place, mood, action or memory, using larger letters for the skeleton and main outline, dense small text for shadows, texture and weight, and sparse words for edges and air, bending, clustering, breaking and thinning along the form like a calligram, in 2–4 brightened colours from the photo on a near-white ground with large deliberate whitespace, so from afar you see a clear image and up close you find it is all text. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-143 or asks for calligram, typographic illustration, word-art portraits or visual poetry from a photo. Formerly Calligram Visual Poetry.",
   "short_description": "彩词叠轮廓·文字图形化·玻璃框画：用从照片里提炼的文字堆出主体轮廓和明暗，远看是图，近看全是字",
   "zh-CN": {
     "name": "彩词叠轮廓·文字图形化·玻璃框画",
@@ -41,7 +41,24 @@
     ]
   },
   "en": {
-    "name": "Calligram Visual Poetry",
+    "name": "Coloured Word Contours · Calligram · Glass-Framed Print",
+    "old_name": "Calligram Visual Poetry",
+    "open": "The cup, bouquet, and side mirror are all rebuilt out of words in different sizes. Tiny text packs tight into the shadows, and loose letters drift off the edges onto the white ground.",
+    "points": [
+      {
+        "title": "Words that talk back",
+        "text": "In the sunset side mirror shot, “KEEP GOING” is squeezed right into the mirror's frame. A mirror is meant to look back, yet the words push you to drive forward. One looks behind while the other hurries you ahead, and the two end up bickering.",
+        "sample": "sample-05.png"
+      },
+      {
+        "title": "Coloured with the coffee",
+        "text": "In the latte art shot, the pitch-black cup and saucer shift into light and dark shades of brown, borrowed straight from the coffee inside. Dark brown words anchor the body of the cup, and lighter brown words curve around the saucer. That shared palette ties the whole set together as one.",
+        "sample": "sample-09.png"
+      }
+    ],
+    "trick": "Before building a shape out of words, pick what the subject itself would say, like “COFFEE” for a cup or “KEEP GOING” for a side mirror. From a distance you see the silhouette, and up close you read the message, so you get to look at the same picture twice. If you are drawing a cat, fill its back with its name, over and over.",
+    "trick_prompt": "Build the subject directly out of themed words: curve larger letters along the contours to form the skeleton, pack dense small text into the shadows, and let the text gradually thin out and scatter along the edges. Extract 2 to 4 colours from the original photo and leave an expansive pale background.",
+    "when": "Best for photos that pair easily with a word or short phrase, like a cup of coffee, a bouquet of roses, a dandelion, or a side mirror.",
     "tagline": "Builds your photo's subject out of words taken from the photo: an image from afar, all text up close.",
     "look": "The subject is made entirely of text: larger letters form the skeleton and main outline, dense small text builds shadows, texture and weight, and sparse words make the edges and the air around it; the words bend, cluster, break off or thin out along the shape, like a visual poem. The words come from the photo's subject, place, mood, action or memories, in whatever language suits the scene, with no gibberish or mechanical repetition. Two to four brightened colours from the photo sit on a near-white ground with plenty of empty space around.",
     "traits": [
@@ -63,15 +80,32 @@
     ]
   },
   "ja": {
-    "name": "文字造形の視覚詩",
-    "tagline": "写真から引き出した言葉で主役の輪郭と陰影を組み上げます。遠くからは絵、近づくとすべて文字です。",
+    "name": "色文字の輪郭・タイポイラスト・ガラス額装アート",
+    "old_name": "文字造形の視覚詩",
+    "open": "カップも花束もサイドミラーも、丸ごと大小さまざまな英単語に置き換わっています。暗いところに細かい文字がみっちり入り、縁から散らばった文字が白地にふわりと漂っています。",
+    "points": [
+      {
+        "title": "絵と逆を言う文字",
+        "text": "夕焼けのサイドミラーの1枚は、ミラーの枠の左下に「KEEP GOING」がぎゅっと入り、周りにも文字がぎっしり詰まっています。後ろを映すはずの鏡なのに、文字のほうは前へ進めと急かしてきます。後ろを見る鏡と前へ急かす言葉が、ちょうど言い合いをしているみたいです。",
+        "sample": "sample-05.png"
+      },
+      {
+        "title": "コーヒーで塗ったカップ",
+        "text": "ラテアートの1枚は、もともと真っ黒だったカップとソーサーが、濃淡のある茶色に変わっています。この茶色は、カップの中のコーヒーから借りてきた色です。濃い茶色の文字がカップの本体を形作り、薄い茶色の文字がソーサーをぐるっと描いて、器一式がひとつにつながっています。",
+        "sample": "sample-09.png"
+      }
+    ],
+    "trick": "文字で絵を組むときは、まず言葉選びからです。そのもの自身が口にしそうな言葉、たとえばコーヒーカップなら「COFFEE」、サイドミラーなら「KEEP GOING」を選びます。離れて見れば形が見えて、近づけば意味が読めるので、1枚の絵を二度楽しめます。猫を描くなら、その子の名前を背中いっぱいに何度も書き込んでみてください。",
+    "trick_prompt": "テーマの文字そのもので被写体を構成する：大きな文字を輪郭に沿って曲げて骨格を作り、密集した小さな文字で暗部を埋め、縁は徐々に疎らにして散らす。元写真から2〜4色を抽出し、淡い地色を大きく残す。",
+    "when": "キーワードをつけやすい写真のときに使います。1杯のコーヒー、バラの花束、タンポポ、あるいはサイドミラーなどです。",
+    "tagline": "写真から抽出した言葉で被写体の輪郭と明暗を描き、遠くから見ると絵、近づくとすべて文字です。",
     "look": "主役はすべて文字でできています。大きめの文字が骨格と主な輪郭をつくり、密集した小さな文字が暗部、質感、重みを、まばらな文字が縁と消えていく空気を表します。文字は形の流れに沿って曲がり、集まり、途切れ、だんだん疎らになり、図形詩のようになります。言葉は写真の主役、場所、気分、動き、思い出から引き出し、言語は場面に合わせて自由に選び、意味のない文字列や機械的な繰り返しは使いません。色は写真から 2〜4 色を取って明るく澄ませ、白に近い地に置き、周りには大きな余白を残します。",
     "traits": [
-      "カリグラム",
-      "写真の言葉でつくる輪郭",
+      "視覚詩的なタイポイラスト",
+      "写真の意味を表す言葉で作る輪郭",
       "字間と文字の密度",
-      "文字がそのまま図になる",
-      "大きな余白"
+      "文字そのものが図形",
+      "たっぷりの余白"
     ],
     "good": [
       "形がわかりやすくシンプルな主役：猫、一本の木、人の横顔、ギター",
@@ -85,14 +119,31 @@
     ]
   },
   "ko": {
-    "name": "문자 조형 시각시",
-    "tagline": "사진에서 길어 올린 글자로 주인공의 윤곽과 명암을 쌓아 올립니다. 멀리서는 그림, 가까이서는 모두 글자입니다.",
+    "name": "색색의 글자 윤곽 · 타이포 일러스트 · 유리 액자",
+    "old_name": "문자 조형 시각시",
+    "open": "컵, 꽃다발, 사이드미러가 모두 크기가 제각각인 영어 단어로 바뀌었어요. 어두운 곳엔 작은 글자가 빽빽하게 들어차고, 가장자리에서 흩어진 알파벳은 흰 바탕 위를 떠다녀요.",
+    "points": [
+      {
+        "title": "그림에 딴지 거는 글자",
+        "text": "노을 진 사이드미러 그림에서는 거울 테두리 왼쪽 아래에 'KEEP GOING'이 비집고 들어가 있어요. 거울은 분명 뒤를 비추는데, 글자는 앞으로 계속 가라고 등을 떠밀죠. 하나는 뒤를 보고 다른 하나는 앞으로 가라고 재촉하니, 둘이 딱 티격태격하는 셈이에요.",
+        "sample": "sample-05.png"
+      },
+      {
+        "title": "커피로 컵에 색 입히기",
+        "text": "라테 아트 그림에서는 원래 새까맣던 컵과 받침이 모두 짙고 옅은 갈색으로 바뀌었어요. 컵 속에 담긴 커피에서 색을 빌려 온 거죠. 짙은 갈색 글자가 컵 몸통을 이루고, 옅은 갈색 글자가 받침을 둥글게 둘러싸면서 컵과 받침이 하나로 이어져요.",
+        "sample": "sample-09.png"
+      }
+    ],
+    "trick": "글자로 사물을 그릴 때는 단어부터 잘 골라야 해요. 그 사물이 직접 할 법한 말로 고르는 거죠. 커피 컵엔 'COFFEE', 사이드미러엔 'KEEP GOING'을 쓰는 것처럼요. 멀리서 보면 모양이 먼저 보이고 가까이서 보면 뜻이 읽혀서, 그림 한 장을 두 번 보는 재미가 있어요. 고양이를 그린다면 이름을 등줄기에 몇 번이고 빼곡히 써 보세요.",
+    "trick_prompt": "주제 단어로 피사체를 직접 구성, 큰 글자는 윤곽을 따라 구부려 뼈대를 잡고 촘촘한 작은 글자로 어두운 부분을 채움, 가장자리로 갈수록 점차 성기게 흩어짐. 원본 사진에서 2–4가지 색을 추출하고 넓은 연한 바탕을 남김.",
+    "when": "사진에 키워드를 붙이기 좋을 때 써 보세요. 커피 한 잔, 장미 한 다발, 민들레, 아니면 사이드미러 같은 사진이요.",
+    "tagline": "사진에서 뽑아낸 단어로 피사체의 윤곽과 명암을 만드는 방식이라, 멀리서는 그림이고 가까이서는 온통 글자입니다.",
     "look": "주인공은 전부 글자로 이루어집니다. 큰 글자가 뼈대와 주요 윤곽을, 빽빽한 작은 글자가 어두운 부분과 질감, 무게를, 드문드문한 글자가 가장자리와 흩어지는 공기를 만듭니다. 글자는 형태의 흐름을 따라 휘고, 모이고, 끊기고, 점점 성글어져 그림 시처럼 됩니다. 문장은 사진의 주인공, 장소, 감정, 동작, 기억에서 길어 오고, 언어는 장면에 맞게 자유롭게 고르며, 의미 없는 글자나 기계적인 반복은 쓰지 않습니다. 색은 사진에서 2~4가지를 골라 밝고 맑게 다듬어 흰색에 가까운 바탕에 두고, 주변에 넓은 여백을 남깁니다.",
     "traits": [
-      "캘리그램",
-      "사진의 단어로 만든 윤곽",
+      "타이포 일러스트",
+      "원본 사진의 의미를 담은 단어로 만든 윤곽",
       "자간과 글자 밀도",
-      "글자가 곧 그림",
+      "그림이 된 글자",
       "넓은 여백"
     ],
     "good": [
@@ -107,14 +158,31 @@
     ]
   },
   "ar": {
-    "name": "شعر بصري بتشكيل الكلمات",
-    "tagline": "يبني العنصر الرئيسي في صورتك من كلمات مأخوذة منها: صورة من بعيد، ونص خالص من قريب.",
+    "name": "كلمات ملونة ترسم محيط الشكل · رسوم حروفية · لوحة بإطار زجاجي",
+    "old_name": "شعر بصري بتشكيل الكلمات",
+    "open": "تحوّل الكوب وباقة الزهور والمرآة الجانبية إلى كلمات إنجليزية بأحجام مختلفة. تتراص الحروف الدقيقة في الظلال، وتطفو أحرف متناثرة عند الحواف فوق خلفية بيضاء.",
+    "points": [
+      {
+        "title": "كلمات تعاند الصورة",
+        "text": "في صورة المرآة الجانبية وقت الغروب، تنحشر عبارة «KEEP GOING» (واصل السير) داخل الإطار. مهمة المرآة النظر إلى الخلف، لكن الكلمات تدفع إلى التقدم. طرف يراقب الوراء وطرف يستعجل السير إلى الأمام، كأنهما يتجادلان.",
+        "sample": "sample-05.png"
+      },
+      {
+        "title": "تلوين الكوب بالقهوة",
+        "text": "في صورة فن اللاتيه، تحوّل الكوب والصحن اللذان كانا شديدَي السواد إلى درجات متباينة من البني. هذا البني مستعار من القهوة داخل الكوب. تحمل الكلمات ذات اللون البني الداكن جسم الكوب، وتلتف الكلمات ذات اللون البني الفاتح لترسم الصحن، فيتماسك الكوب وصحنه كقطعة واحدة.",
+        "sample": "sample-09.png"
+      }
+    ],
+    "trick": "لبناء شكل من الكلمات، اختر أولاً ما قد يقوله الشيء نفسه: كوب القهوة يقول «COFFEE» (قهوة)، والمرآة الجانبية تقول «KEEP GOING» (واصل السير). من بعيد يُرى الشكل، ومن قريب يُقرأ المعنى، فتُشاهد الصورة مرتين. وعند رسم قطة، يُكرَّر اسمها على امتداد ظهرها.",
+    "trick_prompt": "شكّل الموضوع مباشرة من كلمات مرتبطة به: كلمات بحجم كبير تنحني على طول محيط الشكل لبناء الهيكل، ونص صغير كثيف يملأ الظلال، وكلمات تتباعد وتتناثر تدريجياً عند الحواف. استخرج من 2 إلى 4 ألوان من الصورة الأصلية، مع الإبقاء على فراغ واسع بخلفية فاتحة.",
+    "when": "مناسب عندما يسهل ربط الصورة بكلمة مفتاحية: كوب قهوة، أو باقة ورود، أو هندباء برية، أو مرآة جانبية.",
+    "tagline": "تشكّل موضوع الصورة بكلمات مستخلصة منها ترسم محيط الشكل والنور والظل: صورة من بعيد، وكلها كلمات عن قرب.",
     "look": "يتكوّن العنصر كله من النص: حروف أكبر تشكّل الهيكل والخط الخارجي الرئيسي، ونص صغير كثيف يبني الظلال والملمس والثقل، وكلمات متفرقة تصنع الحواف والهواء المحيط؛ وتنحني الكلمات وتتجمّع وتنقطع أو تتباعد على امتداد الشكل، كقصيدة بصرية. تأتي الكلمات من عنصر الصورة ومكانها ومزاجها وحركتها وذكرياتها، بأي لغة تناسب المشهد، بلا رموز عشوائية ولا تكرار آلي. تُؤخذ من الصورة اثنان إلى أربعة ألوان مُفتَّحة توضع على أرضية شبه بيضاء مع فراغ واسع حولها.",
     "traits": [
-      "قصيدة مُشكَّلة",
-      "خط خارجي من كلمات الصورة",
+      "رسوم حروفية",
+      "محيط الشكل مرسوم بكلمات مرتبطة بالصورة الأصلية",
       "تباعد الحروف وكثافة النص",
-      "النص صورةً",
+      "النص هو الشكل البصري",
       "فراغ واسع"
     ],
     "good": [
